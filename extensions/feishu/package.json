@@ -1,0 +1,38 @@
+{
+  "name": "@openclaw/feishu",
+  "version": "2026.1.30",
+  "description": "OpenClaw Feishu channel plugin",
+  "type": "module",
+  "dependencies": {
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "openclaw": "workspace:*"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.1.26"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "feishu",
+      "label": "Feishu",
+      "selectionLabel": "Feishu / Lark",
+      "detailLabel": "Feishu (Message Assistant)",
+      "docsPath": "/channels/feishu",
+      "docsLabel": "feishu",
+      "blurb": "Feishu / Lark bot channel via WebSocket or Webhooks.",
+      "aliases": [
+        "lark"
+      ],
+      "order": 60
+    },
+    "install": {
+      "npmSpec": "@openclaw/feishu",
+      "localPath": "extensions/feishu",
+      "defaultChoice": "npm"
+    }
+  }
+}
